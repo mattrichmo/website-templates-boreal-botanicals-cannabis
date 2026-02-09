@@ -1,0 +1,262 @@
+
+[
+  {
+    "id": "design-ceramics",
+    "slug": "the-design-of-high-end-ceramics",
+    "category": "Design",
+    "title": "The Design of High-End Ceramics",
+    "subtitle": "Function, Form, and the Morning Ritual",
+    "readTime": "6 min read",
+    "date": "June 12, 2024",
+    "author": "Elena M.",
+    "heroImage": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?q=80&w=2000&auto=format&fit=crop",
+    "size": "tall",
+    "excerpt": "There is a quiet dignity in the objects we choose to hold every day. Hand-thrown clay grounds us in the present moment.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "There is a quiet dignity in the objects we choose to hold every day. The morning ritual is not just about the caffeine we consume, but the vessel that holds it. In the soft light of dawn, the texture of hand-thrown clay grounds us in the present moment.",
+        "isLead": true
+      },
+      {
+        "type": "paragraph",
+        "text": "We often rush through the earliest hours, our minds already racing toward the demands of the afternoon. Yet, the simple act of choosing a specific mug—feeling its weight, tracing the imperfections of the glaze with a thumb—can serve as a tactile anchor. It transforms a mindless habit into a deliberate practice of awareness."
+      },
+      {
+        "type": "subheader",
+        "text": "The Philosophy of the Vessel"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ceramics sit at the intersection of geology and chemistry, art and utility. A potter takes the raw earth—silica, alumina, feldspar—and through the alchemy of fire, transforms it into stone."
+      },
+      {
+        "type": "quote",
+        "text": "There is a quiet dignity in the objects we choose to hold every day. To choose beauty is a form of self-respect."
+      },
+      {
+        "type": "imageGrid",
+        "images": [
+          "/images/local/3f7f0ac3963402ae1f5c6c2863d0745c.png",
+          "/images/local/50a777555e45cb2bf4d238267a8cb25e.png"
+        ]
+      }
+    ],
+    "relatedProduct": {
+      "name": "Stoneware Breakfast Bowl",
+      "maker": "Studio Arhoj",
+      "image": "/images/local/c41f3863e00ec802f98a8cc1d5a3370c.png",
+      "category": "Ceramics"
+    }
+  },
+  {
+    "id": "science-terpenes",
+    "slug": "understanding-terpenes",
+    "category": "Science",
+    "title": "Understanding Terpenes",
+    "subtitle": "The Aromatherapy of Cannabis",
+    "readTime": "8 min read",
+    "date": "June 18, 2024",
+    "author": "Dr. Aris T.",
+    "heroImage": "https://images.unsplash.com/photo-1587334206574-327ce4046d40?q=80&w=2000&auto=format&fit=crop",
+    "size": "square",
+    "excerpt": "Beyond cannabinoids, the true character of a strain is defined by terpenes. Conductors of scent and effect.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Beyond cannabinoids like THC and CBD, the true character of a cannabis strain is defined by its terpenes. These aromatic compounds are the architects of scent and the subtle navigators of effect.",
+        "isLead": true
+      },
+      {
+        "type": "subheader",
+        "text": "Nature's Vocabulary"
+      },
+      {
+        "type": "paragraph",
+        "text": "Found in lavender, pine, citrus, and pepper, terpenes are nature's way of communicating. In cannabis, they work in synergy with cannabinoids to modulate our experience."
+      },
+      {
+        "type": "quote",
+        "text": "Scent is the earliest language. Before we speak, we inhale."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Myrcene (Earthy, Musky): Found in mangoes and hops. Promotes relaxation.",
+          "Limonene (Citrus): Mood-elevating and stress-relieving.",
+          "Pinene (Pine, Wood): Promotes alertness and memory retention.",
+          "Linalool (Floral): Found in lavender. Known for calming effects.",
+          "Caryophyllene (Pepper, Spice): Acts on CB2 receptors to reduce inflammation."
+        ]
+      }
+    ],
+    "relatedProduct": {
+      "name": "Calm Tincture",
+      "maker": "Aurum Botanics",
+      "image": "/images/local/5973b54b03b9d4c5e87a41741df33fc3.png",
+      "category": "Wellness"
+    }
+  },
+  {
+    "id": "recipes-elixir",
+    "slug": "lavender-lemon-elixir",
+    "category": "Recipes",
+    "title": "Lavender & Lemon Elixir",
+    "subtitle": "A Refreshing Botanical Infusion",
+    "readTime": "10 min read",
+    "date": "June 25, 2024",
+    "author": "June's Kitchen",
+    "heroImage": "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?q=80&w=2000&auto=format&fit=crop",
+    "size": "square",
+    "excerpt": "Summer afternoons call for beverages that cool the body and calm the mind. A bright, floral pause button.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Summer afternoons call for beverages that cool the body and calm the mind. This Lavender & Lemon Elixir is a bright, floral pause button for your day.",
+        "isLead": true
+      },
+      {
+        "type": "subheader",
+        "text": "The Art of Infusion"
+      },
+      {
+        "type": "paragraph",
+        "text": "The secret to this elixir lies in the homemade simple syrup. By steeping dried lavender buds in hot sugar water, we extract the essential oils without the bitterness."
+      },
+      {
+        "type": "subheader",
+        "text": "Ingredients"
+      },
+      {
+        "type": "list",
+        "items": [
+          "2 oz Fresh Lemon Juice",
+          "1 oz Lavender Simple Syrup",
+          "4 oz Sparkling Water",
+          "Ice Cubes (larger cubes melt slower)",
+          "Garnish: Fresh Lavender Sprig & Lemon Wheel"
+        ]
+      }
+    ],
+    "relatedProduct": {
+      "name": "Botanical Bitters",
+      "maker": "Wildcraft",
+      "image": "/images/local/977a032260bec14550ba447aaf2ec32e.png",
+      "category": "Mixology"
+    }
+  },
+  {
+    "id": "wellness-microdosing",
+    "slug": "micro-dosing-for-professionals",
+    "category": "Wellness",
+    "title": "Micro-dosing for Professionals",
+    "subtitle": "Sub-perceptual Performance",
+    "readTime": "6 min read",
+    "date": "July 02, 2024",
+    "author": "Dr. Aris T.",
+    "heroImage": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2000&auto=format&fit=crop",
+    "size": "wide",
+    "excerpt": "Enter micro-dosing: a tool for the optimized mind. Tuning in without checking out.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The modern professional landscape is shifting. We are moving away from the glorification of burnout and towards sustainable performance. Enter micro-dosing: a tool for the optimized mind.",
+        "isLead": true
+      },
+      {
+        "type": "subheader",
+        "text": "The Science of Sub-Perceptual"
+      },
+      {
+        "type": "quote",
+        "text": "The goal is not to feel 'high'. The goal is to feel like your best self on a good day."
+      },
+      {
+        "type": "paragraph",
+        "text": "A micro-dose acts as a volume knob for the brain's background noise. The constant hum of anxiety is quieted, creating space for 'flow state'."
+      }
+    ],
+    "relatedProduct": {
+      "name": "Focus Mints",
+      "maker": "Kiva Confections",
+      "image": "/images/local/977a032260bec14550ba447aaf2ec32e.png",
+      "category": "Edibles"
+    }
+  },
+  {
+    "id": "culture-sanctuary",
+    "slug": "creating-a-sanctuary-space",
+    "category": "Culture",
+    "title": "Creating a Sanctuary Space",
+    "subtitle": "Designing for Peace of Mind",
+    "readTime": "5 min read",
+    "date": "July 09, 2024",
+    "author": "Sarah J.",
+    "heroImage": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=2000&auto=format&fit=crop",
+    "size": "tall",
+    "excerpt": "Our environment shapes our internal state. The home must become a fortress of solitude—a sanctuary for reset.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Our environment shapes our internal state. In a world of constant digital stimulation, the home must become a fortress of solitude—a sanctuary where the nervous system can reset.",
+        "isLead": true
+      },
+      {
+        "type": "subheader",
+        "text": "The Principles of Calm Design"
+      },
+      {
+        "type": "quote",
+        "text": "The home should be a living entity, breathing in rhythm with those who inhabit it."
+      },
+      {
+        "type": "paragraph",
+        "text": "Start by editing. Remove the unnecessary. Every object in your space should earn its keep, either through utility or beauty."
+      }
+    ],
+    "relatedProduct": {
+      "name": "Linen Throw",
+      "maker": "June's Home",
+      "image": "/images/local/6487f22d2669388af79bfa4b537c086f.png",
+      "category": "Home"
+    }
+  },
+  {
+    "id": "interviews-slow-living",
+    "slug": "the-art-of-slow-living",
+    "category": "Interviews",
+    "title": "The Art of Slow Living",
+    "subtitle": "A Conversation with Potter Yamase",
+    "readTime": "12 min read",
+    "date": "July 16, 2024",
+    "author": "June D.",
+    "heroImage": "https://images.unsplash.com/photo-1493106819501-66d381c466f1?q=80&w=2000&auto=format&fit=crop",
+    "size": "wide",
+    "excerpt": "Master potter Yamase discusses philosophy in his studio. 'Speed is the enemy of quality. Waiting is an active state.'",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "We caught up with master potter Yamase in his hillside studio to discuss the philosophy of 'slow living' and how it influences his work.",
+        "isLead": true
+      },
+      {
+        "type": "subheader",
+        "text": "The Active State of Waiting"
+      },
+      {
+        "type": "quote",
+        "text": "To rush is to ruin. Nature does not hurry, yet everything is accomplished."
+      },
+      {
+        "type": "paragraph",
+        "text": "Yamase argues that speed is the enemy of quality. In his practice, waiting is an active state. 'Western culture treats waiting as a waste,' he says."
+      }
+    ],
+    "relatedProduct": {
+      "name": "Ceramic Vase",
+      "maker": "Yamase Studios",
+      "image": "/images/local/711d532d93c9fd9a601471a8d431db12.png",
+      "category": "Ceramics"
+    }
+  }
+]
